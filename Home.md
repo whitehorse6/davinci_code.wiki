@@ -1,7 +1,7 @@
 ## 회의록
 [[09-16-회의]]
 
-- 참석자 : 바부기(<-이런사람 없음), skLee, drkimchi, PM님
+- 참석자 : 바부기( PM님), skLee, drkimchi,
 - 회의내용
   - Kick Off 미팅 
   - 기본 개발 환경
